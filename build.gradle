@@ -84,6 +84,7 @@ dependencies {
     implementation 'org.apache.poi:poi-ooxml:5.2.5'
     implementation 'org.apache.poi:poi:5.2.5'
 
+    implementation 'commons-net:commons-net:3.13.0' //seguridad
 }
 
 compileJava.options.release = 17
